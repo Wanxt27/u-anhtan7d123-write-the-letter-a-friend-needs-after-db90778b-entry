@@ -13,7 +13,7 @@ someone who has been there, not from a market explainer.
 ## How it works
 
 `main.ts` writes exactly one text file, `/output/entry.txt` — a letter
-of 617 characters, inside the 700-character cap. Before writing, it
+of 625 characters, inside the 700-character cap. Before writing, it
 gate-checks the letter: it must be non-empty and no longer than 700
 characters, or the program refuses to write anything.
 
